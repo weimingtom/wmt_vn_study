@@ -3383,6 +3383,8 @@ western_platform_fonts和ja_platform_fonts
 * http://8ne.sakura.ne.jp:20008/chika/unitbase/xsys35/  
 http://8ne.sakura.ne.jp:20008/chika/unitbase/xsys35/download.html  
 http://fjts.org/~m/Install/PrivPorts/  
+* https://github.com/kichikuou/xsystem4-android  
+from https://github.com/TomorrowX6/AliceHub   
 
 ## System4 (closed source)    
 * (origin, dead) http://kei.stbbs.net/rubyeye/sys40/sdk_dl.html
@@ -3402,7 +3404,9 @@ http://www.alicesoft.co.jp/
 * https://github.com/silas1037/AliceSoft
 
 ## xsystem4, Cross-platform implementation of AliceSoft's System 4 engine
-* https://github.com/nunuhara/xsystem4
+* https://github.com/nunuhara/xsystem4  
+* https://github.com/nunuhara/libsys4    
+from https://github.com/TomorrowX6/AliceHub   
 
 ## AI5-SDL2, Cross-platform implementation of elf's AI5WIN engine
 * (origin) https://github.com/nunuhara/ai5-sdl2
