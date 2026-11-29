@@ -3405,7 +3405,10 @@ http://www.alicesoft.co.jp/
 
 ## xsystem4, Cross-platform implementation of AliceSoft's System 4 engine
 * https://github.com/nunuhara/xsystem4  
+from https://github.com/TomorrowX6/AliceHub   
 * https://github.com/nunuhara/libsys4    
+from https://github.com/TomorrowX6/AliceHub   
+* https://github.com/kichikuou/xsystem4-android  
 from https://github.com/TomorrowX6/AliceHub   
 
 ## AI5-SDL2, Cross-platform implementation of elf's AI5WIN engine
