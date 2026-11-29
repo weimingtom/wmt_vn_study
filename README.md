@@ -1155,6 +1155,10 @@ libretro-onscripter-deps-20240118.tar.xz
 vs2013   
 search baidupan, onscripter_jh_sdl2_fork_v1.rar  
 https://github.com/weimingtom/onscripter-lons_fork   
+* (TODO) https://gitee.com/only998/Onscripter-Official/tree/SDL2-Hspeed-GBK/
+```
+http://onscripter.osdn.jp 官方版的ONS，这里只是为了diff建的，新增SDL2分支，多线程，硬件加速支持~
+```
 
 ## C&D Tools Win GUI  
 * (x) http://blog.livedoor.jp/tormtorm/  
