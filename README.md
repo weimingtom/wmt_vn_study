@@ -2574,6 +2574,40 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 
 ## (TODO) krkr-rs
 * https://github.com/wqLouis/krkr-rs
+* =====
+* https://github.com/wqLouis/krkr-rs/tree/09f1ee2b813456f5b0b52eb83037eece79e64752
+* 
+* xubuntu2604 64bit virtualbox
+* 
+* sudo apt update
+* sudo apt install gcc g++ make cmake pkg-config gedit lftp zig
+* (don't need apt iinstal nasm, need zig and cmake)
+* 
+* tar xf rust-1.100.0-x86_64-unknown-linux-gnu.tar.xz 
+* cd rust-1.100.0-x86_64-unknown-linux-gnu/
+* sudo ./install.sh
+* 
+* cd ..
+* (ffmpeg see krkr-rs-main/crates/platform/media/Cargo.toml)
+* (9.0.1 see krkr-rs-main/Cargo.lock, [[package]]name = "ffmpeg-sys-next" version = "9.0.1")
+* tar xzf FFmpeg-n9.0.1.tar.gz 
+* cd FFmpeg-n9.0.1/
+* ./configure --disable-x86asm
+* make -j8
+* sudo make install
+* 
+* gedit /home/wmt/krkr-rs-main/deps/build.zig
+*         .sanitize_c = false, //.off,
+* (Perhaps you should add the directory containing `alsa.pc')
+* sudo apt install libasound2-dev
+* sudo apt install libc++-dev
+* sudo apt install libc++abi-dev
+* echo | gcc -E -v  -x c -
+* (Unable to generate bindings: ClangDiagnostic("/usr/include/limits.h:124:16: fatal error: 'limits.h' file not found\n"))
+* export C_INCLUDE_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/include
+* cargo build
+* (running failed)
+* =====
 
 ## (TODO) krkrz_rs
 * https://github.com/asukaminato0721/krkrz_rs
