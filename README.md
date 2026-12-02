@@ -2622,6 +2622,7 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 * sudo apt install libxkbcommon-x11-dev
 * cargo build
 * ./target/debug/krkrz_engine
+* (simple running successful, show window, but need to modify tjs files to run more, TODO)   
 * =======
 
 ## kirikiri3-legacy  
