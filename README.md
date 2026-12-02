@@ -6735,6 +6735,12 @@ https://v2ex.com/t/771293
 http://flashempire.com/  
 http://www.flash8.net/  
 * zone-tan-game.rar  
+* Flash.rar/flash game/2500033378.swf, 好热！有人要帮我脱衣服吗？
+* Flash.rar/flash game/game[1].265.com.5590416459.swf, 请转动轮盘脱我的衣服~, 加油喔！！！
+* 桌球游戏.rar, boomtaiqiu.exe, Blast Billiards v2.0
+* high school DXD爆衣游戏1-4.rar
+* 百度挂件baidu_widget
+* swf.rar, [40]穿睡衣.swf
 
 ## Novel.rar, by Java, search my qq mail attach  
 * (dead) https://github.com/roloa/Novel
@@ -6996,3 +7002,50 @@ adv_cocos2dx.rar
 * RJTDSM
 * asv2009
 * asv6
+
+## xkazoku for SDL_X11
+* http://www.nonakap.org/drs/
+* https://github.com/nonakap/xkazoku
+* xkazoku-sdl-20041112.tar.bz2
+
+## Sentimental_Shooting
+* 很经典的纵版飞行射击游戏，画面里都是PLMM，只是难度是有点大，有兴趣可以玩玩，游戏方法：Z键为射击，X键为截图,C键为暂停。
+* SStrainer修改.exe
+* 试玩版.rar
+* 貌似是青涩宝贝的同人飞行射击游戏，待考
+* Sentimental_Shooting.rar
+
+## hgame-yohgas.rar
+* 剑芒罗曼史
+
+## H-GAME鬼畜王兰斯中文版.exe
+* SYSTEM35-V4.EXE
+* SYSTEM35.EXE
+
+## 几个软件.rar, Turboc教学
+
+## 汇编.rar, 汇编2.rar
+
+## clannad  book.rar, CLANNAD小说(1-14卷).umd, FKreader.exe
+
+## 人物立绘软件.7z, Lum 立绘纸娃娃, Lum.exe
+
+## suzuri
+
+## tbm
+
+## Comic Maker
+
+## D.C.II Featuring YunYun!
+
+## MapEditor100.lzh, yaneSDK  
+
+## 魔法少女的哥哥体验版汉化1.0.zip
+* magical_trial_chs.exe, 只有exe没有xp3数据文件
+
+## Raiden3.exe, 雷电3完美硬盘版
+
+
+
+
+
