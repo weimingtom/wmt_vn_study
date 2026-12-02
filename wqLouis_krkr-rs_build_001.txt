@@ -1,0 +1,168 @@
+xubuntu2604 64bit virtualbox
+
+sudo apt update
+sudo apt install gcc g++ make pkg-config gedit lftp
+(don't need apt iinstal nasm, need zig and cmake)
+
+tar xf rust-1.100.0-x86_64-unknown-linux-gnu.tar.xz 
+cd rust-1.100.0-x86_64-unknown-linux-gnu/
+sudo ./install.sh
+cd ..
+
+(ffmpeg see krkr-rs-main/crates/platform/media/Cargo.toml)
+(9.0.1 see krkr-rs-main/Cargo.lock, [[package]]name = "ffmpeg-sys-next" version = "9.0.1")
+tar xzf FFmpeg-n9.0.1.tar.gz 
+cd FFmpeg-n9.0.1/
+./configure --disable-x86asm
+make -j8
+sudo make install
+cd ..
+
+
+
+
+unzip krkr-rs-main.zip 
+cd krkr-rs-main/
+
+(Perhaps you should add the directory containing `alsa.pc')
+sudo apt install libasound2-dev
+
+(Unable to generate bindings: ClangDiagnostic("/usr/include/limits.h:124:16: fatal error: 'limits.h' file not found\n"))
+sudo apt install linux-libc-dev
+sudo apt install apt-file
+sudo apt-file update
+apt-file search limits.h | grep /usr/lib/
+sudo apt install libc6-dev
+cargo build
+
+echo | gcc -E -v  -x c -
+export C_INCLUDE_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/include
+cargo build
+
+(warning: tjs@1.0.0: zig not found (needed to build C++ deps and compile tjs2). Install it or set ZIG.)
+sudo apt install zig
+
+  --- stderr
+  /home/wmt/krkr-rs-main/deps/build.zig.zon:6:20: error: unable to connect to server: ConnectionRefused
+              .url = "https://github.com/fmtlib/fmt/archive/refs/tags/10.2.1.tar.gz",
+                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  /home/wmt/krkr-rs-main/deps/build.zig.zon:10:20: error: unable to connect to server: ConnectionRefused
+              .url = "https://github.com/gabime/spdlog/archive/refs/tags/v1.14.1.tar.gz",
+                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  /home/wmt/krkr-rs-main/deps/build.zig.zon:14:20: error: unable to connect to server: ConnectionRefused
+              .url = "https://github.com/boostorg/boost/releases/download/boost-1.87.0/boost-1.87.0-b2-nodocs.tar.gz",
+                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+sudo apt install cmake
+cargo build
+
+
+  --- stderr
+  /home/wmt/krkr-rs-main/deps/build.zig:157:24: error: type 'bool' has no members
+          .sanitize_c = .off,
+
+
+->
+gedit /home/wmt/krkr-rs-main/deps/build.zig
+        .sanitize_c = false, //.off,
+
+cargo build
+(wait a long time to build tjs)
+
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: rust-lld: error: unable to find library -lc++
+          rust-lld: error: unable to find library -lc++abi
+          collect2: error: ld returned 1 exit status
+
+
+
+
+
+
+sudo apt install libc++-dev
+sudo apt install libc++abi-dev
+cargo build
+
+
+
+
+
+wmt@wmt-VirtualBox:~/krkr-rs-main$ cargo build
+warning: could not load dep-graph from `/home/wmt/krkr-rs-main/target/debug/incremental/fs-22l3vof4zzdub/s-hooxcdxufy-1hcpm6a-9m1gatfpwfk14zw5dayiy11aq/dep-graph.bin`: memory map must have a non-zero length
+
+warning: `fs` (lib) generated 1 warning
+   Compiling app v1.0.0 (/home/wmt/krkr-rs-main/crates/app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.64s
+
+
+
+wmt@wmt-VirtualBox:~/krkr-rs-main$ target/debug/krkr --help
+krkr-rs host
+
+USAGE:
+    krkr [OPTIONS] [GAME]
+
+OPTIONS:
+    --headless                    Run offscreen (no window; a GPU only with --backend vulkan).
+    --frames N                    Headless frames to run (default: 120).
+    --fps N                       Frame-rate limit in frames per second (default: 60, range: 1..=1000).
+    --backend null|vulkan         Render backend (default: null).
+    --preload-archives            Read every mounted archive into memory at mount, trading its size in resident memory for per-entry reads.
+    --debug-overlay               Draw FPS/1% low, CPU, disk I/O, memory and object counts in the top-left corner.
+    --graphic-cache-limit LIMIT   Decoded-image cache: none, 0/unlimited, or bytes (default: reference default).
+    --dump-frame PATH             Write the presented frame to PATH as a PNG (the most recent frame; the null backend).
+    --resolution WxH              The resolution in device pixels the run is created at; the window keeps it (default: the platform's resizable window).
+    --fullscreen                  Create the window on the primary monitor at the display's own resolution, and keep it.
+    --slow-report-ms N            Bound the wall-clock time the run spends reporting slow frames (default: unbounded; 0 reports no slow frame).
+    --slow-frame-ms N             The frame gap at which a frame is reported as slow (default: 250; the 30 fps budget is 33.3).
+    --no-frame-report             Skip the frame-time distribution the run prints as its last line (on by default).
+    --vm-report                   Measure the VM's script compilation and print its analysis at the end of the run.
+    --native-resolution           Read every texture with a bilinear filter instead of point-sampling it (experimental; off by default).
+    --archive XP3                 Mount an XP3 archive (repeatable, later wins); with none, every *.xp3 under the base directory mounts.
+    --base-dir DIR                App path (default: first archive's parent).
+    -h, --help                    Print this help.
+    GAME                          Game directory (recursively scanned for *.xp3) or an XP3 file.
+
+
+
+
+wmt@wmt-VirtualBox:~/krkr-rs-main$ ./target/debug/krkr ./data.xp3
+[2026-12-02T04:12:39.328Z INFO  engine::engine] engine.frame: the presentation mapping vm_size=1280x720 device_size=1280x720 scale=1.000
+[2026-12-02T04:12:39.328Z INFO  engine::engine] engine.scene: this backend cannot run effect pipelines; the display bitmap is blended on the CPU
+[2026-12-02T04:12:39.330Z INFO  app::runner] app.runner: the window is created resolution=1280x720 fixed=false framebuffer=1280x720 native_resolution=false
+[2026-12-02T04:12:39.407Z INFO  platform::linux::audio] audio: the output device is opened at 48000 Hz / 2 channel(s) with F32 samples
+[2026-12-02T04:12:39.409Z INFO  app::audio] app.audio: opened device=output sample_rate=48000 channels=2
+[2026-12-02T04:12:39.413Z INFO  engine::storage] engine.storage: opened data.xp3 entries=181
+[2026-12-02T04:12:39.457Z INFO  compat::natives::plugins::xp3_filter] xp3_filter: xp3filter.tjs not found; archive content is not filtered
+[2026-12-02T04:12:39.458Z WARN  app::game] app.startup: cannot list a plugin folder: file-system path not found: /home/wmt/krkr-rs-main/system
+[2026-12-02T04:12:39.458Z WARN  app::game] app.startup: cannot list a plugin folder: file-system path not found: /home/wmt/krkr-rs-main/plugin
+[2026-12-02T04:12:39.521Z INFO  compat::natives::debug] 读取了Config.tjs ，消耗时间(25ms)
+[2026-12-02T04:12:39.531Z INFO  compat::natives::debug] 读取了UpdateConfig.tjs ，消耗时间(10ms)
+[2026-12-02T04:12:39.532Z INFO  compat::natives::debug] KAG System 正在读取中...
+[2026-12-02T04:12:39.544Z INFO  compat::plugins_native] Plugins.link("layerExImage.dll"): built-in emulation activated
+[2026-12-02T04:12:39.545Z INFO  compat::natives::debug] 读取了LayerEx.tjs ，消耗时间(12ms)
+[2026-12-02T04:12:39.560Z INFO  compat::natives::debug] 读取了Utils.tjs ，消耗时间(15ms)
+[2026-12-02T04:12:39.571Z INFO  compat::natives::debug] 读取了KAGLayer.tjs ，消耗时间(10ms)
+[2026-12-02T04:12:39.589Z INFO  compat::natives::debug] 读取了ButtonLayer.tjs ，消耗时间(18ms)
+[2026-12-02T04:12:39.605Z INFO  compat::natives::debug] 读取了SelectLayer.tjs ，消耗时间(17ms)
+[2026-12-02T04:12:39.624Z INFO  compat::natives::debug] 读取了MapSelectLayer.tjs ，消耗时间(19ms)
+[2026-12-02T04:12:39.656Z INFO  compat::natives::debug] 读取了DialogLayer.tjs ，消耗时间(31ms)
+[2026-12-02T04:12:39.692Z INFO  compat::natives::debug] 读取了HistoryLayer.tjs ，消耗时间(35ms)
+[2026-12-02T04:12:39.707Z INFO  compat::natives::debug] 读取了BGM.tjs ，消耗时间(15ms)
+[2026-12-02T04:12:39.714Z INFO  compat::natives::debug] 读取了SE.tjs ，消耗时间(6ms)
+[2026-12-02T04:12:39.725Z INFO  compat::natives::debug] 读取了Movie.tjs ，消耗时间(10ms)
+[2026-12-02T04:12:39.740Z INFO  compat::natives::debug] 读取了Conductor.tjs ，消耗时间(15ms)
+[2026-12-02T04:12:39.759Z INFO  compat::natives::debug] 读取了AffineLayer.tjs ，消耗时间(19ms)
+[2026-12-02T04:12:39.781Z INFO  compat::natives::debug] 读取了ActionLayer.tjs ，消耗时间(22ms)
+[2026-12-02T04:12:39.806Z INFO  compat::natives::debug] 读取了AnimationLayer.tjs ，消耗时间(22ms)
+[2026-12-02T04:12:39.820Z INFO  compat::natives::debug] 读取了GraphicLayer.tjs ，消耗时间(14ms)
+[2026-12-02T04:12:39.951Z INFO  compat::natives::debug] 读取了MessageLayer.tjs ，消耗时间(130ms)
+[2026-12-02T04:12:39.964Z INFO  compat::natives::debug] 读取了Menus.tjs ，消耗时间(14ms)
+[2026-12-02T04:12:39.976Z INFO  compat::natives::debug] 读取了DefaultMover.tjs ，消耗时间(9ms)
+[2026-12-02T04:12:40.169Z INFO  compat::natives::debug] 读取了MainWindow.tjs ，消耗时间(193ms)
+[2026-12-02T04:12:40.171Z INFO  compat::natives::debug] 脚本读取消耗了 677ms 的时间
+[2026-12-02T04:12:40.172Z INFO  compat::natives] startup: native time (top 10): Scripts.execStorage=1360.4ms/23
+krkr: failed to open game: startup: startup.tjs: Not a function or invalid method/property type
+frame times: frames=1 gaps=0 kept=0 paced=yes(16.7ms) startup=922.2ms
+
+
+
