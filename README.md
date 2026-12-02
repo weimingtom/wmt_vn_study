@@ -2576,6 +2576,7 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 * https://github.com/wqLouis/krkr-rs
 * =====
 * https://github.com/wqLouis/krkr-rs/tree/09f1ee2b813456f5b0b52eb83037eece79e64752
+* https://github.com/weimingtom/wmt_vn_study/blob/master/wqLouis_krkr-rs_build_001.txt
 * 
 * xubuntu2604 64bit virtualbox
 * 
