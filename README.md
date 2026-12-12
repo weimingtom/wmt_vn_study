@@ -6561,9 +6561,11 @@ ScriptSource_2__.rar, ScriptSource_2.zip, ScriptSource_1.zip
 * (origin) https://web.archive.org/web/20030213070434/https://pyon.org/furukawa/watasimo/gnscripter.html
 * 我只能在ccscripter的源代码中看到一处关于GNScripter的注释,但只是一小段不重要的代码,并非完整
 
-## Games of RMMZ, RPGMaker MZ  
-* あの夏の島?, あの夏の島? [RJ398173] [エロクマ]  
+## Games of RMMZ, RPGMaker MZ, RPG Maker MZ  
+* あの夏の島?, あの夏の島? [RJ398173] [エロクマ], RJ398173_trial.zip    
 https://www.dlsite.com/maniax/work/=/product_id/RJ398173.html/  
+* d_757131t.zip, 光のプリンセス ティアリープリズム, 光之公主-蒂亚莉·普利兹姆   
+https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_757131/   
 
 ## Emulators on PlayStation Vita, Visual novel engines
 * https://emulation.gametechwiki.com/index.php/Emulators_on_PlayStation_Vita  
