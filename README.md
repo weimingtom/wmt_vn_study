@@ -6950,6 +6950,21 @@ https://web.archive.org/web/20110617000946/http://unclemion.com/onscripter/relea
 https://web.archive.org/web/20110617000946/http://unclemion.com/onscripter/pub/ponscr/fonts.zip  
 * My (weimingtom) used and favorite default.ttf for Nscripter and ONScripter: 萝莉体(???), 实际是: 浪漫雅圆  
 https://github.com/weimingtom/onscripter-libretro_fork/blob/master/onscripter-libretro/deps/onscripter-jh/default.ttf
+* default.ttf for Japanese Nscripter and ONScripter: Sazanami Gothic  
+https://github.com/weimingtom/ccscripter_cpp2/blob/master/onscripter_jp_test/default_sjis.ttf  
+```
+‌Sazanami Gothic（さざなみゴシック）是一款日文黑体（Gothic）字体‌，
+由日本電子書体和田研制作，版本 001.000，常简称为“さざなみゴシック”或“Sazanami Gothic”。‌‌
+
+字体基本信息
+‌字体家族‌：さざなみゴシック（Sazanami Gothic）
+‌书体类型‌：黑体（Heiti/Gothic）
+‌字重与字宽‌：中等（Medium），正常宽度
+‌文件格式‌：TTF
+‌字符总数‌：约 13,169～13,172 个字符
+‌字形数‌：约 13,578～13,593 个
+‌覆盖文字‌：日文、拉丁文、西里尔文、希腊文、中文及多种符号 ‌‌
+```
 * noto, NotoSansSChinese-windows.zip, Noto Sans, 思源黑体  
 ```
 思源黑体, 由Adobe和Google于2014年联合发布，开源免费、可商用，覆盖中日韩多种语言，有7档字重，是目前最常用的免费黑体之一
