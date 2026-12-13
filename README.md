@@ -483,6 +483,9 @@ https://lycoris2475.xxxxxxxx.jp/ons/ONS20100510_QVGA.zip
 ```
 Uncle Mion's ONScripter Corner
 about the English branch of ONScripter, a game scripting engine 
+
+我突然想起为啥onscripter-en的图标是个温泉标志，
+应该是个发音梗，因为onsen=温泉
 ```
 * (origin, dead) http://onscripter.denpa.mobi/?page_id=26  
 (origin) https://web.archive.org/web/20100726192846/http://onscripter.denpa.mobi/?page_id=26  
