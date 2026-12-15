@@ -3299,6 +3299,21 @@ http://blog.yam.com/kctsang/article/5507230
 th2x_chspatch_ver103.exe, ToHeart2 XRATED 简体中文汉化包, 2008/9/17    
 TH2脚本编辑器1.02final.exe, ToHeart2脚本编辑器, 2006/12/8  
 
+## th2xr-portable
+* https://github.com/ripdog/th2xr-portable
+* search 115, SDT.PAK, FNT.PAK
+```
+我发现github上有个人把toheart2 xrated（TH2XD）开源的代码移植到跨平台了（存疑）：
+ripdog/th2xr-portable，
+很可能是用AI做的（原版用directx画屏幕的，我估计很多人卡在这个问题上），用vcpkg编译。
+但它的说明写着只测试了英文版，所以还不能确定我能否跑起来，但既然这样应该也不远了，
+我觉得我可以去研究这个
+
+th2xr-portable研究。我测试过可以运行，不过不能跑日文版原版，只能跑英文版，
+或者替换英文版的两个文件SDT.PAK和FNT.PAK才能运行，效果如下。不过我还没开始研究，
+可能等以后有机会再研究（我还要看看有没有其他人也研究这个项目） ​​​
+```
+
 ## xlvns, Leaf Visual Novel System for X (XLVNS)    
 * (origin, ?) http://leafbsd.denpa.org  
 * (origin) https://github.com/catmirrors/xlvns  
