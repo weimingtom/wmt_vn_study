@@ -3348,6 +3348,8 @@ see http://hoshina.denpa.org/mglvns/
 运行方法是把bin/cue文件放在exe旁边，而我是通过ultraiso把toheart的pc版转换成bin格式
 （另存为，bin，然后就会保存为bin格式和cue格式）
 ```
+* https://archive.org/details/LeafToHeart
+* https://archive.org/details/v30616_ToHeart_PSE  
 
 ## xsystem35, System35, System3, XSystem35 Lite      
 * (origin) https://web.archive.org/web/19990922092008/http://www.aist-nara.ac.jp/~masaki-c/private/unitbase/xsys35/download.html  
