@@ -3337,6 +3337,18 @@ see http://hoshina.denpa.org/mglvns/
 ## XMulti, X11 mascot based on gal-game "To Heart"  
 * http://www.denpa.org/~go/xmulti/  
 
+## toheart-nx
+* https://github.com/760194962/toheart-nx
+* [970523][Leaf]To Heart(rr3).rar
+* toheart-nx-windows.zip, toheart-nx-nightly.zip
+* TO_HEART.cue, TO_HEART.bin  
+```
+我发现有个人把toheart的pc版（97版，不是PSE版，PSE版是DVD）用SDL2跑起来：760194962/toheart-nx，
+（可能用了AI），效果如下。我可能会记录下来，有时间会研究。
+运行方法是把bin/cue文件放在exe旁边，而我是通过ultraiso把toheart的pc版转换成bin格式
+（另存为，bin，然后就会保存为bin格式和cue格式）
+```
+
 ## xsystem35, System35, System3, XSystem35 Lite      
 * (origin) https://web.archive.org/web/19990922092008/http://www.aist-nara.ac.jp/~masaki-c/private/unitbase/xsys35/download.html  
 * (origin) https://web.archive.org/web/19990428071024/http://www.aist-nara.ac.jp/~masaki-c/private/unitbase/xsys35/index.html
