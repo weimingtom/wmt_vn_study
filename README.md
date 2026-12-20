@@ -7098,6 +7098,11 @@ adv_cocos2dx.rar
 
 ## Raiden3.exe, 雷电3完美硬盘版
 
+## https://github.com/weimingtom/onscripter-en-rust
+
+## https://github.com/weimingtom/onscripter_csharp2
+* https://github.com/weimingtom/onscripter_csharp2
+* https://github.com/weimingtom/onscripter_csharp
 
 
 
