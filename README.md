@@ -3299,6 +3299,11 @@ th2x_chspatch_ver103.exe, ToHeart2 XRATED 简体中文汉化包, 2008/9/17
 TH2脚本编辑器1.02final.exe, ToHeart2脚本编辑器, 2006/12/8  
 * (**TODO**, not runnable) https://github.com/weimingtom/th2scriptengine_msys2   
 * https://github.com/weimingtom/toheart2p  
+* 澄空汉化补丁_ver103.7z
+* PC toheart2 澄空汉化补丁1.0.rar
+* [Leaf]ToHeart2澄空汉化还原XX补丁.rar
+* to heart2 XD（汉化补丁103＋官方升级档＋6线还原补丁）.rar
+* ToHeart2_GB.exe, 我编译的(?)复制出来用于测试wine, ToHeart2_GBK.exe, ToHeart2.exe, merge.zip      
 
 ## th2xr-portable
 * https://github.com/ripdog/th2xr-portable
