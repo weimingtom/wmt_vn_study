@@ -6284,6 +6284,7 @@ https://www.bilibili.com/video/av338148/
 ## SaE引擎和教程, ???
 
 ## (just record) 混合牛奶, みるひおれ(ver1.01).zip
+* 汉化版: hunhenn.rar(???), hunhenn.exe, 可能是RPGMaker 2k或者2k3, RPG_RT.exe, Map0001.lmu, Harmony.dll  
 
 ## gkEngine
 * https://github.com/gameknife/gkEngine
