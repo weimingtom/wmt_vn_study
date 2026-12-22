@@ -7106,3 +7106,5 @@ adv_cocos2dx.rar
 
 ## 游戏收集.txt
 
+## https://github.com/Saykrd/VisNovAS3
+
