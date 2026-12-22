@@ -3765,7 +3765,7 @@ Actually there are 2 versions : PSSuiteSDK_098.exe and PSM_SDK_1.21.02.exe
 * search NovelPressBeta.jar (not source, only a runnable jar package and with 00.txt)    
 * NovelPressBeta.jar
 * NovelPressTest.jar  
-
+* NovelPress_android.7z   
 
 
 ## Maid2  
