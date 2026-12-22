@@ -538,7 +538,7 @@ SDL_image-1.2.10.tar.gz
 SDL_mixer-1.2.11.tar.gz
 SDL_ttf-2.0.9.tar.gz
 SDL-1.2.14.tar.gz
-smpeg.rar, see
+smpeg.rar (smpeg-0.4.5 ???), see
 	svn co svn://svn.icculus.org/smpeg/trunk smpeg
 	https://icculus.org/smpeg/
 	https://github.com/icculus/smpeg
@@ -3294,7 +3294,7 @@ http://blog.yam.com/kctsang/article/5507230
 * aquaplus_sources__.rar  
 * ScriptEngine.rar
 * ScriptEngine-0.0.1.rar
-* merge__.rar  
+* (with game data) merge__.rar  
 * 澄空汉化补丁_ver103_v2.7z  
 th2x_chspatch_ver103.exe, ToHeart2 XRATED 简体中文汉化包, 2008/9/17    
 TH2脚本编辑器1.02final.exe, ToHeart2脚本编辑器, 2006/12/8  
