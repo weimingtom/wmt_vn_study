@@ -207,7 +207,8 @@ http://senzogawa.s90.xrea.com/cheetsheet/cheetsheet.html
 http://senzogawa.s90.xrea.com/reference.html  
 * nsaout.rar, nsaout.exe  
 see http://nscripter.insani.org/sdk.html  
-nscr_sdk.zip, nsdec.zip, sardec.zip  nsaout.zip  
+nscr_sdk.zip, nsdec.zip, sardec.zip  nsaout.zip   
+nsaout源码, see 工具.rar, exe和源代码放在一起, nsaout(Narcissu系列(NSA格式)解资源工具)zip.zip, from 工具.rar   
 * NScripterHelpFilesV1.rar  
 * nscr261-小渡汉化版.rar  
 * nscr248_chs.7z, nscr282_chs.7z, nscr282-1_chs.7z
@@ -222,8 +223,6 @@ http://www5f.biglobe.ne.jp/~t-susumu/library/tpad.html
 http://ginnie.kntware.net/  
 http://www.k-collect.net/pe/index.htm
 ```
-* nsaout源码  
-工具.rar  
 * みずいろ, see NScripterDevV1.rar\er\Projects, see mizuiro.7z    
 * nscripter_antlr.rar  
 * c70_demo.zip   
