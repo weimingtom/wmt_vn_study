@@ -7170,7 +7170,21 @@ https://github.com/ljkgpxs/virtualnoah
 https://github.com/OpenNoah/virtualnoah   
 https://github.com/OpenNoahEdu/virtualnoah  
 
-## pinball
+## pinball, Space Cadet三维弹球开源移植版  
+```
+好像很早就有人移植了pinball到linux上（应该算是逆向工程吧，基于SDL2，带声音），
+k4zmu2a/SpaceCadetPinball，我试过是可以跑的，但需要原版windows版的数据文件，
+我是在archive上得到的（方法是，flathub安装时加上-v开关就能看到，
+然后因为这个archive原因，我怎么都没办法安装到flatpak版），
+至于编译，我还没研究，我猜测是有开源掌机版，可以参考PortMaster
+的Space Cadet Pinball和PortMaster-New的space.cadet.pinball
+
+我测试过开源版的三维弹球可以在开源掌机R36S上PORTS下运行，效果如下，
+有声音，安装方法是在portmaster（旧仓库）上下载Space Cadet Pinball.zip
+文件然后加上原版数据文件（需要自己找，我是通过flatpak加上-v开关安装时得到）即可，
+放在ports目录下，确保sh文件在ports目录顶层即可（放子目录不行），
+A键发射，L键和R键挡板，Start启动
+```
 * Pinball.zip, pinball_linux, https://github.com/k4zmu2a/SpaceCadetPinball
 * https://github.com/christianhaitian/PortMaster/blob/main/Space%20Cadet%20Pinball.zip
 * https://github.com/PortsMaster/PortMaster-New/tree/main/ports/space.cadet.pinball
