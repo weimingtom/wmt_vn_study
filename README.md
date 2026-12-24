@@ -7143,3 +7143,12 @@ adv_cocos2dx.rar
 
 ## https://github.com/Saykrd/VisNovAS3
 
+## しょぼんのアクション Syobon Action，Cat Mario, 猫版马里奥   
+* http://www.geocities.jp/z_gundam_tanosii/home/applet/Main.html
+* (N/A) https://skydrive.live.com/?cid=a6906c9852f9c0c8&id=A6906C9852F9C0C8%21174
+* http://www.iteye.com/topic/384169
+* http://cid-a6906c9852f9c0c8.skydrive.live.com/self.aspx/%e5%85%ac%e9%96%8b/Syobon_Action_080ex.rar
+* C++版：http://www.geocities.jp/z_gundam_tanosii/home/Main.html (含代码，用VC2008express编译)
+* JAVA版：http://www.geocities.jp/z_gundam_tanosii/home/applet/Main.html
+* https://dic.pixiv.net/a/しょぼんのアクション
+
