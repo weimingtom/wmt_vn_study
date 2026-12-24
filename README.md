@@ -3303,7 +3303,8 @@ TH2脚本编辑器1.02final.exe, ToHeart2脚本编辑器, 2006/12/8
 * PC toheart2 澄空汉化补丁1.0.rar
 * [Leaf]ToHeart2澄空汉化还原XX补丁.rar
 * to heart2 XD（汉化补丁103＋官方升级档＋6线还原补丁）.rar
-* ToHeart2_GB.exe, 我编译的(?)复制出来用于测试wine, ToHeart2_GBK.exe, ToHeart2.exe, merge.zip      
+* ToHeart2_GBK.exe, 我编译的(?)复制出来用于测试wine
+* ToHeart2_GB.exe, ToHeart2.exe, merge.zip      
 * ToHeart2XD.zip, 2.请安装官方升级补丁 TH2X_update102.exe 和 th2x_dpl200.exe, TOHEART2 R18.EXE  
 ```
 此汉化补丁包含的所有文件及其安装位置一览：
