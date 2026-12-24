@@ -7153,4 +7153,20 @@ adv_cocos2dx.rar
 * https://dic.pixiv.net/a/しょぼんのアクション
 * syobon-action.zip, Syobon_Action_080ex.rar, DxLib_VC3_06c.exe, DxLibMake3_06c.exe, mario.rar
 * Main.class, Main.java
+* https://github.com/iyzsong/syobonaction-libretro
+
+## NP1100 (mips, virtualnoah) and NC1020 (6502, wqx/nc1020.cpp, work_nc1020_v1.tar.gz)  
+* 我发现我把两个模拟器给搞混了，np1100是诺亚舟mips架构，而NC1020是文曲星6502架构 ​  ​​
+* https://github.com/weimingtom/m5stack-tab5-esp32-p4-rv32ima#references  
+* https://github.com/weimingtom/wmt_mips_study/blob/master/README.md  
+* https://github.com/gywan94/m5stack-tab5-nc1020  
+https://github.com/wangyu-/NC2000  
+https://github.com/johnaa123/miyoo_src/blob/master/wqx/nc1020.cpp  
+work_nc1020_v1.tar.gz  
+nc1020在ubuntu14下的编译运行效果，不过键位有问题，软键盘点不下去（可能要改代码）。  
+这个代码其实是在miyoo的开源项目中，叫johnaa123/miyoo_src ​​  ​
+* virtualnoah, NP1100, JZ4740, qemu-NP_120730  
+https://github.com/ljkgpxs/virtualnoah  
+https://github.com/OpenNoah/virtualnoah   
+https://github.com/OpenNoahEdu/virtualnoah  
 
