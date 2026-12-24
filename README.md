@@ -7151,4 +7151,6 @@ adv_cocos2dx.rar
 * C++版：http://www.geocities.jp/z_gundam_tanosii/home/Main.html (含代码，用VC2008express编译)
 * JAVA版：http://www.geocities.jp/z_gundam_tanosii/home/applet/Main.html
 * https://dic.pixiv.net/a/しょぼんのアクション
+* syobon-action.zip, Syobon_Action_080ex.rar, DxLib_VC3_06c.exe, DxLibMake3_06c.exe, mario.rar
+* Main.class, Main.java
 
