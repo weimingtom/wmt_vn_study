@@ -7170,3 +7170,11 @@ https://github.com/ljkgpxs/virtualnoah
 https://github.com/OpenNoah/virtualnoah   
 https://github.com/OpenNoahEdu/virtualnoah  
 
+## pinball
+* Pinball.zip, pinball_linux, https://github.com/k4zmu2a/SpaceCadetPinball
+* https://github.com/christianhaitian/PortMaster/blob/main/Space%20Cadet%20Pinball.zip
+* https://github.com/PortsMaster/PortMaster-New/tree/main/ports/space.cadet.pinball
+
+## popcap (以前经典宝石游戏, 宝石迷阵, 三消游戏鼻祖的开发公司) open source game engine, very very old   
+* https://github.com/LolHacksRule/popcap
+* https://github.com/sureandrew/SexyAppFramework
