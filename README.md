@@ -3304,6 +3304,35 @@ TH2脚本编辑器1.02final.exe, ToHeart2脚本编辑器, 2006/12/8
 * [Leaf]ToHeart2澄空汉化还原XX补丁.rar
 * to heart2 XD（汉化补丁103＋官方升级档＋6线还原补丁）.rar
 * ToHeart2_GB.exe, 我编译的(?)复制出来用于测试wine, ToHeart2_GBK.exe, ToHeart2.exe, merge.zip      
+* ToHeart2XD.zip, 2.请安装官方升级补丁 TH2X_update102.exe 和 th2x_dpl200.exe, TOHEART2 R18.EXE  
+```
+此汉化补丁包含的所有文件及其安装位置一览：
+
+简体中文补丁文件                       说明
+..\Leaf\ToHeart2 XRATED\mov\Leaf_800x600_5M.avi AQUAPLUS LOGO
+..\Leaf\ToHeart2 XRATED\fnt.pak             GBK字库
+..\Leaf\ToHeart2 XRATED\INSTALL.INF         安装信息
+..\Leaf\ToHeart2 XRATED\patch.pak           汉化补丁核心文件
+..\Leaf\ToHeart2 XRATED\ToHeart2_GBK.exe       读取GBK编码字库的主程序
+
+迷你游戏汉化补丁文件
+..\Leaf\ToHeart2 XRATED\SSS\data\font.dat     迷你游戏的字库
+..\Leaf\ToHeart2 XRATED\SSS\SSS_cn.exe       汉化后的迷你游戏主程序
+
+TH2X字库自定义工具文件
+..\Leaf\ToHeart2 XRATED\fnt\ASCII.tbl         码表
+..\Leaf\ToHeart2 XRATED\fnt\FontCreator.exe     字库生成工具
+..\Leaf\ToHeart2 XRATED\fnt\GBK.tbl         码表
+..\Leaf\ToHeart2 XRATED\fnt\newGBK.tbl       码表
+..\Leaf\ToHeart2 XRATED\fnt\使用说明.txt       字库生成工具简单使用说明
+..\Leaf\ToHeart2 XRATED\ToHeart2_GB.exe       读取GB2312编码字库的主程序（当你生成的字库用的是GB2312编码时，需使用此主程序进行游戏）
+
+日文1.02补丁文件
+..\Leaf\ToHeart2 XRATED\fnt.pak             日文字库
+..\Leaf\ToHeart2 XRATED\INSTALL.INF         安装信息
+..\Leaf\ToHeart2 XRATED\patch.pak           日文1.02版补丁文件
+..\Leaf\ToHeart2 XRATED\ToHeart2.exe         日文1.02版主程序
+```
 
 ## th2xr-portable
 * https://github.com/ripdog/th2xr-portable
