@@ -7192,3 +7192,19 @@ A键发射，L键和R键挡板，Start启动
 ## popcap (以前经典宝石游戏, 宝石迷阵, 三消游戏鼻祖的开发公司) open source game engine, very very old   
 * https://github.com/LolHacksRule/popcap
 * https://github.com/sureandrew/SexyAppFramework
+
+## NScript-rs
+* ==================
+* For Win11, for NScript-rs-0.1.1
+* https://github.com/NScript-rs/NScript-rs
+* rm -r /etc/pacman.d/gnupg/
+* pacman-key --init && while ! pacman-key --populate msys2; do continue; done
+* (use MSYS2 MINGW64, don't use rustup windows version)
+* (don't use /C/Users/admin/.rustup/toolchains/stable-x86_64-pc-windows-gnu/bin/cargo.exe)
+* pacman -Sy
+* pacman -S mingw-w64-x86_64-rust
+* cd /d/work_onsrs/NScript-rs-0.1.1
+* cargo clean
+* cargo build -p nscript-player
+* ./target/debug/nscript.exe ../onscripter-en-rust-master/onscripter_jp_test/
+* ==================
