@@ -7194,9 +7194,9 @@ A键发射，L键和R键挡板，Start启动
 * https://github.com/sureandrew/SexyAppFramework
 
 ## NScript-rs
+* https://github.com/NScript-rs/NScript-rs
 * ==================
 * For Win11, for NScript-rs-0.1.1
-* https://github.com/NScript-rs/NScript-rs
 * rm -r /etc/pacman.d/gnupg/
 * pacman-key --init && while ! pacman-key --populate msys2; do continue; done
 * (use MSYS2 MINGW64, don't use rustup windows version)
@@ -7207,4 +7207,8 @@ A键发射，L键和R键挡板，Start启动
 * cargo clean
 * cargo build -p nscript-player
 * ./target/debug/nscript.exe ../onscripter-en-rust-master/onscripter_jp_test/
+```
+关于rust的windows版在windows下有时候会无法用cargo build编译成功的问题，我目前找到最好的方法是用msys2编译，
+但不能用windows版或rustup，而是直接用pacman -S来安装msys2自己的rust，然后就能cargo build成功了
+```
 * ==================
