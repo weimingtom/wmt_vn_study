@@ -10,6 +10,6 @@
 
 ## 雪葬, 雪葬Setsusou
 * 【杂谈】被电脑病毒毁掉的gal社团，与寻找其遗失14年的作品的故事  
-* https://www.bilibili.com/video/BV1dUxC6UEiC/
+* https://www.bilibili.com/video/BV1tzWt6XE2f/
 * https://vndb.org/r21690
 
