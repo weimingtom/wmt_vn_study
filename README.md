@@ -336,6 +336,29 @@ pygame (1.9.1release)
 * https://github.com/qwwqeras1145-bot/mgq-android-native-engine  
 * Only Parser ? Not sure. Choose folder to play. It supports nscript.dat and also 0.txt.   
 
+## NScript-rs, by Rust  
+* https://github.com/NScript-rs/NScript-rs
+* https://github.com/NScript-rs/NScript-rs/tree/44e61509ed49f72743774c765c3776a3683b1326
+* 似乎是一个全新实现的nscripter/onscripter, 但支持多种nscripter的命令集合, 参考crates/script/data/commands.tsv   
+* https://github.com/NScript-rs/NScript-rs/blob/main/crates/script/data/commands.tsv
+* ==================
+* For Win11, for NScript-rs-0.1.1
+* rm -r /etc/pacman.d/gnupg/
+* pacman-key --init && while ! pacman-key --populate msys2; do continue; done
+* (use MSYS2 MINGW64, don't use rustup windows version)
+* (don't use /C/Users/admin/.rustup/toolchains/stable-x86_64-pc-windows-gnu/bin/cargo.exe)
+* pacman -Sy
+* pacman -S mingw-w64-x86_64-rust
+* cd /d/work_onsrs/NScript-rs-0.1.1
+* cargo clean
+* cargo build -p nscript-player
+* ./target/debug/nscript.exe ../onscripter-en-rust-master/onscripter_jp_test/
+```
+关于rust的windows版在windows下有时候会无法用cargo build编译成功的问题，我目前找到最好的方法是用msys2编译，
+但不能用windows版或rustup，而是直接用pacman -S来安装msys2自己的rust，然后就能cargo build成功了
+```
+* ==================
+
 ## onscripter  
 * (origin, dead? the osdn.jp/sourceforge.jp version is before github version and after infoseek version) https://onscripter.osdn.jp  
 (origin, dead?) https://onscripter.osdn.jp/onscripter.html  
@@ -7192,23 +7215,3 @@ A键发射，L键和R键挡板，Start启动
 ## popcap (以前经典宝石游戏, 宝石迷阵, 三消游戏鼻祖的开发公司) open source game engine, very very old   
 * https://github.com/LolHacksRule/popcap
 * https://github.com/sureandrew/SexyAppFramework
-
-## NScript-rs
-* https://github.com/NScript-rs/NScript-rs
-* ==================
-* For Win11, for NScript-rs-0.1.1
-* rm -r /etc/pacman.d/gnupg/
-* pacman-key --init && while ! pacman-key --populate msys2; do continue; done
-* (use MSYS2 MINGW64, don't use rustup windows version)
-* (don't use /C/Users/admin/.rustup/toolchains/stable-x86_64-pc-windows-gnu/bin/cargo.exe)
-* pacman -Sy
-* pacman -S mingw-w64-x86_64-rust
-* cd /d/work_onsrs/NScript-rs-0.1.1
-* cargo clean
-* cargo build -p nscript-player
-* ./target/debug/nscript.exe ../onscripter-en-rust-master/onscripter_jp_test/
-```
-关于rust的windows版在windows下有时候会无法用cargo build编译成功的问题，我目前找到最好的方法是用msys2编译，
-但不能用windows版或rustup，而是直接用pacman -S来安装msys2自己的rust，然后就能cargo build成功了
-```
-* ==================
