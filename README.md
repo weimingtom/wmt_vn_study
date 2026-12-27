@@ -2651,6 +2651,14 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 * ./target/debug/krkrz_engine
 * (simple running successful, show window, but need to modify tjs files to run more, TODO)   
 * =======
+* https://github.com/asukaminato0721/krkrz_rs/tree/c6d435014ea1dc531ba9b97c98181533ac3fe2de
+* Win11, msys2, MSYS2 UCRT64
+* pacman -S ucrt64/mingw-w64-ucrt-x86_64-rust
+* cargo clean
+* cargo build -r
+* ./target/release/krkrz_engine --project-dir /d/work/krkrsdl2-miyoo-a30-master/data_ori
+* (can not run all data.xp3, throw exceptions or absolute storage name: $$$ This is a protected archive
+* =======
 
 ## kirikiri3-legacy  
 * https://github.com/w-dee/kirikiri3-legacy  
