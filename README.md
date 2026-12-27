@@ -2640,7 +2640,14 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 * =====
 * libkrkr_android.so
 * https://github.com/wqLouis/krkr-rs/blob/android/android/README.md
-* 
+* https://github.com/wqLouis/krkr-rs/blob/android/android/app/src/main/AndroidManifest.xml#L61
+* see below  
+
+## mochimochi (closed source) libkrkr_android.so  
+* https://github.com/TomieAi/mochimochi/releases/download/1.1.4/app-release.apk
+* see libkrkr_android.so
+* https://github.com/wqLouis/krkr-rs/blob/android/android/README.md
+* https://github.com/wqLouis/krkr-rs/blob/android/android/app/src/main/AndroidManifest.xml#L61  
 
 ## (TODO) krkrz_rs
 * https://github.com/asukaminato0721/krkrz_rs
