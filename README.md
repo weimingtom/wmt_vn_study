@@ -7238,5 +7238,29 @@ A键发射，L键和R键挡板，Start启动
 * https://github.com/LolHacksRule/popcap
 * https://github.com/sureandrew/SexyAppFramework
 
-## https://github.com/OWCramer/KiriKit
+## kr macos/ios
+* https://github.com/OWCramer/KiriKit
 * https://github.com/OWCramer/shiori
+* https://github.com/friedrich-de/FateStayNight_iOS-Mining/releases/tag/latest-build
+* https://github.com/OWCramer/KiriKit/tree/main
+* https://github.com/TsangAsuna/krkrz
+* https://github.com/kimsutto/kirikiri-ipad-runtime/tree/main
+* 
+
+## kr android
+* https://github.com/AetherKiri/Aether/tree/main/bridge/krkr2_runtime/src
+* https://github.com/TomieAi/mochimochi/releases/tag/1.1.4
+* https://github.com/friedrich-de/FateStayNight_iOS-Mining/releases/tag/latest-build
+* https://github.com/TsangAsuna/krkrz
+* https://github.com/sunxibing114514/LusicGal/releases
+
+## TODO
+* https://github.com/AdingApkgg/wvn
+* https://github.com/khjxiaogu/ScriptEnginePlugin/tree/master
+* https://github.com/Yamilemon/krkr-sora
+* https://github.com/Comet387/kirikinux2
+* https://github.com/Erige005/Kirikiroid2-NX
+* https://github.com/Lisesharte-p/kirikiroid2-port
+* https://github.com/shoui520/Kirikiri-Vita
+* https://github.com/navik677/kk4v
+* https://github.com/TsangAsuna/krkrz
