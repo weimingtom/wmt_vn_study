@@ -2649,7 +2649,8 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 * sudo apt install libxkbcommon-x11-dev
 * cargo build
 * ./target/debug/krkrz_engine
-* (simple running successful, show window, but need to modify tjs files to run more, TODO)   
+* (simple running successful, show window, but need to modify tjs files to run more, TODO)
+* (can run in a short time for krkrz-windows-x86_64_test_v1.7z (extract https://github.com/weimingtom/kirikiroid2lite/blob/master/_testdata/data.xp3 to a folder), but quickly throw exception)
 * =======
 * https://github.com/asukaminato0721/krkrz_rs/tree/c6d435014ea1dc531ba9b97c98181533ac3fe2de
 * Win11, msys2, MSYS2 UCRT64
@@ -2658,6 +2659,7 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 * cargo build -r
 * ./target/release/krkrz_engine --project-dir /d/work/krkrsdl2-miyoo-a30-master/data_ori
 * (can not run all data.xp3, throw exceptions or absolute storage name: $$$ This is a protected archive
+* (can run in a short time for krkrz-windows-x86_64_test_v1.7z (extract https://github.com/weimingtom/kirikiroid2lite/blob/master/_testdata/data.xp3 to a folder), but quickly throw exception)
 * =======
 
 ## kirikiri3-legacy  
