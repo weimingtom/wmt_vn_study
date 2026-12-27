@@ -2561,6 +2561,8 @@ krkrsdl3同时也是旧柚 (com.vintage.pomelo, 一个鸿蒙6纯血鸿蒙应用)
 https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.md#no-binary-no-apk-no-hap-just-record-not-for-android-vintagepomelo-%E6%97%A7%E6%9F%9A-bundle-name-is-comvintagepomelo  
 ```
 
+## (TODO) https://github.com/luxiaoling-mc/NimbusVN  
+
 ## Kirakira, by Rust 
 * https://github.com/liulifox233/Kirakira
 * =======
@@ -2598,7 +2600,7 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 * cargo build -p krkr-desktop --release
 * (compile failed, 'limits.h' file not found)
 
-## (TODO) krkr-rs
+## (TODO) krkr-rs / libkrkr_android.so
 * https://github.com/wqLouis/krkr-rs
 * =====
 * NOTE: **Virtual Box Need 21.3 GB**
@@ -2636,6 +2638,9 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 * cargo build
 * (running failed)
 * =====
+* libkrkr_android.so
+* https://github.com/wqLouis/krkr-rs/blob/android/android/README.md
+* 
 
 ## (TODO) krkrz_rs
 * https://github.com/asukaminato0721/krkrz_rs
