@@ -7237,3 +7237,6 @@ A键发射，L键和R键挡板，Start启动
 ## popcap (以前经典宝石游戏, 宝石迷阵, 三消游戏鼻祖的开发公司) open source game engine, very very old   
 * https://github.com/LolHacksRule/popcap
 * https://github.com/sureandrew/SexyAppFramework
+
+## https://github.com/OWCramer/KiriKit
+* https://github.com/OWCramer/shiori
