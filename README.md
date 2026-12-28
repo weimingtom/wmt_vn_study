@@ -2620,6 +2620,7 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 * cd ..
 * (ffmpeg see krkr-rs-main/crates/platform/media/Cargo.toml)
 * (9.0.1 see krkr-rs-main/Cargo.lock, [[package]]name = "ffmpeg-sys-next" version = "9.0.1")
+* (download FFmpeg-n9.0.1.tar.gz from https://github.com/FFmpeg/FFmpeg/tags)   
 * tar xzf FFmpeg-n9.0.1.tar.gz 
 * cd FFmpeg-n9.0.1/
 * ./configure --disable-x86asm
