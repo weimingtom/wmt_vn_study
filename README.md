@@ -6049,7 +6049,7 @@ https://dlsoft.dmm.co.jp/detail/russ_0314/
 ## OpenBGI
 * https://github.com/Cytlan/openbgi
 * https://github.com/Cytlan/openbgi/releases/tag/v1.1a-pre-2
-* Usage: openbgi.exe <Game Directory>
+* Usage: openbgi.exe [Game Directory]
 * タユタマ体験版 368M, tayutama_trial_Web.zip, 游魂体验版, https://www.lumpofsugar.co.jp/product/tayutama/download/trial.html, http://oic.storage-service.jp/hmain3.htm
 * 黎明前的琉璃色 中文硬盘版.rar, 默示版, 但启动被光盘问题卡住无法启动
 * 水色重制版.7z, 启动失败, 脚本报错
