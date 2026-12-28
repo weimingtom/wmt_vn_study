@@ -4942,9 +4942,6 @@ css-engine, nifty-gui, fenggui, java-universal-css-engine
 * SWT公司项目  
 旧工程打包.rar  
 
-## thefoggycity/BGIScrViewer  
-* https://github.com/thefoggycity/BGIScrViewer  
-
 ## Some books code    
 * Visual C++_RPG游戏程序设计.rar  
 * Visual C++冒险游戏程序设计.rar  
@@ -6022,6 +6019,9 @@ Narcissu
 * https://sourceforge.net/projects/netscripter/  
 * https://netscripter.sourceforge.net  
 
+## thefoggycity/BGIScrViewer  
+* https://github.com/thefoggycity/BGIScrViewer  
+
 ## BGI, Buriko, Buriko General Interpreter‌  
 * (??? Not Sure) Steam version of 'Higurashi When They Cry - Ch.1 Onikakushi', but it is actually in old Unity    
 ```
@@ -6045,6 +6045,18 @@ Ethornell (現稱 Buriko General Interpreter) 是日本其中一個常用的 AVG
 * BGI.dll src, 《更胜黎明前的琉璃色》简体中文汉化补丁V1.1.1.rar  
 * (?) russ_0314t.zip, 黄昏のフォルクローレ_体験版  
 https://dlsoft.dmm.co.jp/detail/russ_0314/  
+
+## OpenBGI
+* https://github.com/Cytlan/openbgi
+* https://github.com/Cytlan/openbgi/releases/tag/v1.1a-pre-2
+* tayutama_trial_Web.zip, 游魂体验版,
+* 黎明前的琉璃色 中文硬盘版.rar, 默示版, 但启动被光盘问题卡住无法启动
+* 水色重制版.7z, 启动失败, 脚本报错
+```
+我测试过openbgi可以运行游魂体验版，不过水色重制版不行（脚本错误），黎明前的琉璃色也不行（虽然作者说支持，
+但可能要改脚本，弹出对话框提示放入光盘），我可能还要测试一下有没有其他支持的游戏，目前看来还很好用 ​​。
+另外注意的是，直接运行openbgi.exe会看到启动器，准确做法是openbgi.exe <游戏目录>
+```
 
 ## Visual Novel Wiki
 * https://www.vnwiki.xyz
@@ -7245,7 +7257,6 @@ A键发射，L键和R键挡板，Start启动
 * https://github.com/OWCramer/KiriKit/tree/main
 * https://github.com/TsangAsuna/krkrz
 * https://github.com/kimsutto/kirikiri-ipad-runtime/tree/main
-* 
 
 ## kr android
 * https://github.com/AetherKiri/Aether/tree/main/bridge/krkr2_runtime/src
