@@ -2882,6 +2882,17 @@ NOTE: .iso version contains MAXCODE00000.lic, but .zip version not
 ```
 * https://ux.getuploader.com/RLM/
 * https://ux.getuploader.com/RLM2/
+* 除了System4外见过的最复杂的novel game引擎  
+https://blog.csdn.net/umier2000/article/details/83974514  
+```
+除了右上角的TPC编译器（脚本也要编译=_=b）外，其余窗口都是从菜单中选出来的。。。
+另外，如果没有lic文件它是无法启动=_=b
+PS:
+最复杂的（当时——发现的时候觉得。。。）是爱丽丝的系统四
+http://kei.stbbs.net/rubyeye/sys40/sdk_dl.html
+现在想起来觉得爱丽丝的那个引擎非常像OllyDbg的动画步进——
+上面那个rlm貌似无法做到。。。
+```
 
 ## xkanon (If built in linux, only for ubuntu 14.04 32bit, not good in 64bit, todo)     
 * (origin, dead) http://www.creator.club.ne.jp/~jagarl/xkanon.html  
@@ -3553,6 +3564,17 @@ http://www.alicesoft.co.jp/
 * http://sidealice.com/  
 * http://8ne.sakura.ne.jp:20008/chika/unitbase/xsys35/  
 * https://github.com/silas1037/AliceSoft
+* 除了System4外见过的最复杂的novel game引擎  
+https://blog.csdn.net/umier2000/article/details/83974514  
+```
+除了右上角的TPC编译器（脚本也要编译=_=b）外，其余窗口都是从菜单中选出来的。。。
+另外，如果没有lic文件它是无法启动=_=b
+PS:
+最复杂的（当时——发现的时候觉得。。。）是爱丽丝的系统四
+http://kei.stbbs.net/rubyeye/sys40/sdk_dl.html
+现在想起来觉得爱丽丝的那个引擎非常像OllyDbg的动画步进——
+上面那个rlm貌似无法做到。。。
+```
 
 ## xsystem4, Cross-platform implementation of AliceSoft's System 4 engine
 * https://github.com/nunuhara/xsystem4  
@@ -6050,7 +6072,16 @@ https://dlsoft.dmm.co.jp/detail/russ_0314/
 * https://github.com/Cytlan/openbgi
 * https://github.com/Cytlan/openbgi/releases/tag/v1.1a-pre-2
 * Usage: openbgi.exe [Game Directory]
-* タユタマ体験版 368M, tayutama_trial_Web.zip, 游魂体验版, https://www.lumpofsugar.co.jp/product/tayutama/download/trial.html, http://oic.storage-service.jp/hmain3.htm
+* タユタマ体験版 368M, tayutama_trial_Web.zip, 游魂体验版   
+https://www.lumpofsugar.co.jp/product/tayutama/download/trial.html  
+http://oic.storage-service.jp/hmain3.htm  
+https://blog.csdn.net/umier2000/article/details/84269039  
+```
+游魂体验版截图
+タユタマ-kiss on my deity-  Copyright(C)lumpofsugar
+http://www.lumpofsugar.co.jp/
+http://oic.storage-service.jp/hmain3.htm
+```
 * 黎明前的琉璃色 中文硬盘版.rar, 默示版, 但启动被光盘问题卡住无法启动
 * 水色重制版.7z, 启动失败, 脚本报错
 ```
