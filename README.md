@@ -7310,3 +7310,6 @@ A键发射，L键和R键挡板，Start启动
 * https://github.com/TsangAsuna/krkrz
 
 ## (TODO, 光盘代码) Delphi 经典游戏程序设计40例
+
+## fvp_template_v1.7z
+* https://github.com/xmoezzz/rfvp
