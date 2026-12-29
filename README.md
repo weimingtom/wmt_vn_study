@@ -7313,3 +7313,5 @@ A键发射，L键和R键挡板，Start启动
 
 ## fvp_template_v1.7z
 * https://github.com/xmoezzz/rfvp
+* https://vndb.org/r?f=foFVP
+
