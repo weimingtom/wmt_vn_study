@@ -7341,5 +7341,7 @@ D:\work_rfvp\iroseka>"D:\Program Files\Android\Android Studio\jbr\bin\java" -jar
 * https://github.com/tao88vip/fvp-databank-extended
 * https://github.com/Yamato6/VNTools-rs/tree/main/favorite-fvp
 * https://github.com/search?q=lua2hcb&type=code&p=1
+* https://github.com/Yamato6/VNTools/tree/master/fvp
+* https://github.com/search?q=HCB+opcode&type=code
 
 
