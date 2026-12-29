@@ -7323,3 +7323,6 @@ D:\work_rfvp\iroseka>"D:\Program Files\Android\Android Studio\jbr\bin\java" -jar
 ```
 * https://github.com/Max-Grabov/FVPReimplement
 * https://github.com/ArisuMika520/FVP-Yuki
+* https://docs.rs/crate/lua2hcb_compiler/latest
+* (???????????) fvp_template_v2.7z, fvp_template_v1.7z (注意，AI生成，没有用hcb后缀，可能要改成hcb后缀才能测试运行）
+
