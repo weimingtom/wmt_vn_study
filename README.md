@@ -7313,6 +7313,7 @@ A键发射，L键和R键挡板，Start启动
 
 ## FVP
 * https://github.com/xmoezzz/rfvp
+* (???) https://github.com/HIHINGI/rfvp
 * https://vndb.org/r?f=foFVP
 * 五彩斑斓的世界体验版, Iroseka_trial.zip, いろとりどりのセカイ 体験版, http://www.favo-soft.jp/soft/product/world/download.htm, http://www.favo-soft.jp/soft/download/trial/Iroseka_trial.zip
 * 星空のメモリア
@@ -7328,6 +7329,7 @@ D:\work_rfvp\iroseka>"D:\Program Files\Android\Android Studio\jbr\bin\java" -jar
 * https://docs.rs/crate/lua2hcb_compiler/latest
 * (???????????) fvp_template_v2.7z, fvp_template_v1.7z (注意，AI生成，没有用hcb后缀，可能要改成hcb后缀才能测试运行）
 * https://github.com/akerou/fvp
+* (???) https://github.com/Tabing010102/fvp/blob/master/hcb_opcodes.h
 * https://github.com/LifeCheckpoint/hcb-ir-editor
 * https://github.com/LifeCheckpoint/hcb-ir-editor/blob/main/skills/hcb-ir-editor/references/from-zero.md
 * https://www.kungal.com/topic/3564
@@ -7344,5 +7346,6 @@ D:\work_rfvp\iroseka>"D:\Program Files\Android\Android Studio\jbr\bin\java" -jar
 * https://github.com/search?q=lua2hcb&type=code&p=1
 * https://github.com/Yamato6/VNTools/tree/master/fvp
 * https://github.com/search?q=HCB+opcode&type=code
+* (???) https://github.com/2439905184/Galgame-Engine-Collect
 
 
