@@ -7311,7 +7311,9 @@ A键发射，L键和R键挡板，Start启动
 
 ## (TODO, 光盘代码) Delphi 经典游戏程序设计40例
 
-## fvp_template_v1.7z
+## rfvp
 * https://github.com/xmoezzz/rfvp
 * https://vndb.org/r?f=foFVP
+* Iroseka_trial.zip, いろとりどりのセカイ 体験版, http://www.favo-soft.jp/soft/product/world/download.htm, http://www.favo-soft.jp/soft/download/trial/Iroseka_trial.zip
+* fvp_template_v1.7z
 
