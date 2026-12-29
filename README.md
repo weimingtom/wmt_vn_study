@@ -7311,7 +7311,7 @@ A键发射，L键和R键挡板，Start启动
 
 ## (TODO, 光盘代码) Delphi 经典游戏程序设计40例
 
-## rfvp
+## FVP
 * https://github.com/xmoezzz/rfvp
 * https://vndb.org/r?f=foFVP
 * 五彩斑斓的世界体验版, Iroseka_trial.zip, いろとりどりのセカイ 体験版, http://www.favo-soft.jp/soft/product/world/download.htm, http://www.favo-soft.jp/soft/download/trial/Iroseka_trial.zip
@@ -7322,7 +7322,23 @@ Require Java 21
 D:\work_rfvp\iroseka>"D:\Program Files\Android\Android Studio\jbr\bin\java" -jar jfvp-desktop-0.2.0-all.jar
 ```
 * https://github.com/Max-Grabov/FVPReimplement
+* ============================================
 * https://github.com/ArisuMika520/FVP-Yuki
 * https://docs.rs/crate/lua2hcb_compiler/latest
 * (???????????) fvp_template_v2.7z, fvp_template_v1.7z (注意，AI生成，没有用hcb后缀，可能要改成hcb后缀才能测试运行）
+* https://github.com/akerou/fvp
+* https://github.com/LifeCheckpoint/hcb-ir-editor
+* https://github.com/LifeCheckpoint/hcb-ir-editor/blob/main/skills/hcb-ir-editor/references/from-zero.md
+* https://www.kungal.com/topic/3564
+* https://github.com/NovaJack-debug/fvp-text-jump
+* https://github.com/NovaJack-debug/Favorite-HD-RFVP-Patch
+* https://github.com/vn-tools/fvp-tools
+* https://github.com/Nikaidou-Shinku/fvp-unpacker
+* https://github.com/lxl66566/fvp-rs
+* https://github.com/Huohua-newbie/FVPTachieComposer
+* (???) https://github.com/moegebytes/tools
+* https://github.com/MisagoSuzu/fvp-save-tool
+* https://github.com/tao88vip/fvp-databank-extended
+* https://github.com/Yamato6/VNTools-rs/tree/main/favorite-fvp
+
 
