@@ -7315,7 +7315,6 @@ A键发射，L键和R键挡板，Start启动
 * https://github.com/xmoezzz/rfvp
 * https://vndb.org/r?f=foFVP
 * 五彩斑斓的世界体验版, Iroseka_trial.zip, いろとりどりのセカイ 体験版, http://www.favo-soft.jp/soft/product/world/download.htm, http://www.favo-soft.jp/soft/download/trial/Iroseka_trial.zip
-* fvp_template_v1.7z
 * 星空のメモリア
 * https://github.com/PaperBoat258/jfvp
 ```
