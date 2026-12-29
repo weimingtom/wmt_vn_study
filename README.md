@@ -7318,7 +7318,9 @@ A键发射，L键和R键挡板，Start启动
 * fvp_template_v1.7z
 * 星空のメモリア
 * https://github.com/PaperBoat258/jfvp
+```
+Require Java 21
+D:\work_rfvp\iroseka>"D:\Program Files\Android\Android Studio\jbr\bin\java" -jar jfvp-desktop-0.2.0-all.jar
+```
 * https://github.com/Max-Grabov/FVPReimplement
 * https://github.com/ArisuMika520/FVP-Yuki
-
-
