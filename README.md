@@ -2678,7 +2678,7 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 ## kirilume
 * https://github.com/kirilume/kirilume
 * ==================
-* For Win11, for rfvp-0.3.0, build success
+* For Win11, for https://github.com/kirilume/kirilume/tree/e1fb9e1e846f948aa118ee1c447c35349edc7622, building and running success
 * rm -r /etc/pacman.d/gnupg/
 * pacman-key --init && while ! pacman-key --populate msys2; do continue; done
 * (use MSYS2 UCRT64, don't use rustup windows version)
