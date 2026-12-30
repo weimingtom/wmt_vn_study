@@ -7351,7 +7351,7 @@ D:\work_rfvp\iroseka>"D:\Program Files\Android\Android Studio\jbr\bin\java" -jar
 ## rfvp
 * https://github.com/xmoezzz/rfvp
 * ==================
-* For Win11, for rfvp-0.3.0
+* For Win11, for rfvp-0.3.0, build success (only for 0.3.0)
 * rm -r /etc/pacman.d/gnupg/
 * pacman-key --init && while ! pacman-key --populate msys2; do continue; done
 * (use MSYS2 UCRT64, don't use rustup windows version)
@@ -7364,6 +7364,8 @@ D:\work_rfvp\iroseka>"D:\Program Files\Android\Android Studio\jbr\bin\java" -jar
 * (ignore some errors)
 * (copy game data files to ./target/release/)
 * ./target/release/rfvp
+* ====================
+* For Win11, for rfvp-0.3.0, build failed (for 0.7.0 and latest)
 * ($ cargo --version)
 * (cargo 1.101.0 (6b5fa4792 2026-12-16) (Rev1, Built by MSYS2 project))
 * ($ rustc --version)
