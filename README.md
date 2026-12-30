@@ -7348,4 +7348,21 @@ D:\work_rfvp\iroseka>"D:\Program Files\Android\Android Studio\jbr\bin\java" -jar
 * https://github.com/search?q=HCB+opcode&type=code
 * (???) https://github.com/2439905184/Galgame-Engine-Collect
 
+## rfvp
+* https://github.com/xmoezzz/rfvp
+* ==================
+* For Win11, for NScript-rs-0.1.1
+* rm -r /etc/pacman.d/gnupg/
+* pacman-key --init && while ! pacman-key --populate msys2; do continue; done
+* (use MSYS2 UCRT64, don't use rustup windows version)
+* (don't use /C/Users/admin/.rustup/toolchains/stable-x86_64-pc-windows-gnu/bin/cargo.exe)
+* pacman -Sy
+* pacman -S ucrt64/mingw-w64-ucrt-x86_64-rust
+* cd /d/work_rfvp/rfvp-0.3.0
+* cargo clean
+* cargo build -r
+* (ignore some errors)
+* (copy game data files to ./target/release/)
+* ./target/release/rfvp
+* ===================
 
