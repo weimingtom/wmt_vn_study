@@ -7308,6 +7308,7 @@ A键发射，L键和R键挡板，Start启动
 * https://github.com/shoui520/Kirikiri-Vita
 * https://github.com/navik677/kk4v
 * https://github.com/TsangAsuna/krkrz
+* https://github.com/Eslzzyl/krkrgo
 
 ## (TODO, 光盘代码) Delphi 经典游戏程序设计40例
 
