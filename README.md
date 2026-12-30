@@ -2675,6 +2675,25 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 * (can run in a short time for krkrz-windows-x86_64_test_v1.7z, by extracting https://github.com/weimingtom/kirikiroid2lite/blob/master/_testdata/data.xp3 to a folder, and modify some files, but quickly throw exception)
 * =======
 
+## kirilume
+* https://github.com/kirilume/kirilume
+* ==================
+* For Win11, for rfvp-0.3.0, build success
+* rm -r /etc/pacman.d/gnupg/
+* pacman-key --init && while ! pacman-key --populate msys2; do continue; done
+* (use MSYS2 UCRT64, don't use rustup windows version)
+* (don't use /C/Users/admin/.rustup/toolchains/stable-x86_64-pc-windows-gnu/bin/cargo.exe)
+* pacman -Sy
+* pacman -S ucrt64/mingw-w64-ucrt-x86_64-rust
+* cd /d/work_rfvp/kirilume-main
+* cargo clean
+* cargo build -r
+* (copy game data file to D:\data.xp3)
+* ./target/release/kirilume.exe run-data "D:\\data.xp3"
+* (or use "./target/release/kirilume.exe run xxx.tjs")
+* (IGNORE ffmpeg.dll???, not tested)
+* ====================
+
 ## kirikiri3-legacy  
 * https://github.com/w-dee/kirikiri3-legacy  
 
