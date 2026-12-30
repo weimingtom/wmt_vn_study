@@ -7364,5 +7364,10 @@ D:\work_rfvp\iroseka>"D:\Program Files\Android\Android Studio\jbr\bin\java" -jar
 * (ignore some errors)
 * (copy game data files to ./target/release/)
 * ./target/release/rfvp
+* ($ cargo --version)
+* (cargo 1.101.0 (6b5fa4792 2026-12-16) (Rev1, Built by MSYS2 project))
+* ($ rustc --version)
+* (rustc 1.101.0 (4fe83d837 2026-12-22) (Rev1, Built by MSYS2 project))
+* (rfvp-0.7.0 cargo build failed)
 * ===================
 
