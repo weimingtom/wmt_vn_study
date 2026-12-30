@@ -7365,7 +7365,7 @@ D:\work_rfvp\iroseka>"D:\Program Files\Android\Android Studio\jbr\bin\java" -jar
 * (copy game data files to ./target/release/)
 * ./target/release/rfvp
 * ====================
-* For Win11, for rfvp-0.3.0, build failed (for 0.7.0 and latest)
+* For Win11, for rfvp-0.3.0, build failed (for 0.7.0 and latest) (0.6.0 git failed???)
 * ($ cargo --version)
 * (cargo 1.101.0 (6b5fa4792 2026-12-16) (Rev1, Built by MSYS2 project))
 * ($ rustc --version)
