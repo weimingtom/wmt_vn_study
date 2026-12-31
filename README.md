@@ -2694,7 +2694,7 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 * (IGNORE ffmpeg.dll???, not tested)
 * ====================
 
-## krkrz-rs, only for japanese xp3
+## krkrz-rs, only for japanese shift-jis xp3
 * https://github.com/fitudao3788/krkrz-rs
 * ===========================
 * For Win11, for https://github.com/fitudao3788/krkrz-rs/tree/1cefc229b5aa1a378e2455dda40a0549b2250b0a, building and running success, but only for japanese sjis xp3
