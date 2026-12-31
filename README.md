@@ -2694,6 +2694,29 @@ https://github.com/weimingtom/wmt_android_galgame_test_suite/blob/master/README.
 * (IGNORE ffmpeg.dll???, not tested)
 * ====================
 
+## krkrz-rs, only for japanese xp3
+* https://github.com/fitudao3788/krkrz-rs
+* ===========================
+* For Win11, for https://github.com/fitudao3788/krkrz-rs/tree/1cefc229b5aa1a378e2455dda40a0549b2250b0a, building and running success, but only for japanese sjis xp3
+* rm -r /etc/pacman.d/gnupg/
+* pacman-key --init && while ! pacman-key --populate msys2; do continue; done
+* (use MSYS2 UCRT64, don't use rustup windows version)
+* (don't use /C/Users/admin/.rustup/toolchains/stable-x86_64-pc-windows-gnu/bin/cargo.exe)
+* pacman -Sy
+* pacman -S ucrt64/mingw-w64-ucrt-x86_64-rust
+* 
+* cd /d/work_rfvp/krkrz-rs-main
+* cargo clean
+* cargo build -r
+* 
+* (You need to make krkrz-player.exe Working Directory to kirikiri2 game data folder, or put exe to the game's "data/" folder)
+* (Copy the folder krkrsdl2-miyoo-a30-master to ./krkrsdl2-miyoo-a30-master)  
+* cd krkrsdl2-miyoo-a30-master/kr2_230r2_sjis_merge/
+* (or, cd ./krkrsdl2-miyoo-a30-master/kr2_230r2_sjis_merge/)
+* (or, cd /d/work_rfvp/krkrz-rs-main/krkrsdl2-miyoo-a30-master/kr2_230r2_sjis_merge)
+* ../../target/release/krkrz-player.exe
+* ../../target/release/krkrz-player.exe --log
+
 ## kirikiri3-legacy  
 * https://github.com/w-dee/kirikiri3-legacy  
 
