@@ -7366,7 +7366,7 @@ A键发射，L键和R键挡板，Start启动
 Require Java 21
 D:\work_rfvp\iroseka>"D:\Program Files\Android\Android Studio\jbr\bin\java" -jar jfvp-desktop-0.2.0-all.jar
 ```
-* (TODO) jfvp_v1.7z  
+* (TODO) jfvp_v1.7z, jfvp_v4_can_run.7z (for jdk8)  
 * https://github.com/Max-Grabov/FVPReimplement
 * ============================================
 * https://github.com/ArisuMika520/FVP-Yuki
