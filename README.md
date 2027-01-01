@@ -7366,7 +7366,15 @@ A键发射，L键和R键挡板，Start启动
 Require Java 21
 D:\work_rfvp\iroseka>"D:\Program Files\Android\Android Studio\jbr\bin\java" -jar jfvp-desktop-0.2.0-all.jar
 ```
-* (TODO) jfvp_v1.7z, jfvp_v4_can_run.7z (for jdk8)  
+* (TODO) jfvp_v4_can_run.7z (for jdk8)  
+```
+我现在可以用jdk8编译运行jfvp了——虽然有些画面上的bug，我找时间检查一下是哪里写错了。
+关于下载libgdx jar文件的问题，其实有一个非常简单的方法，就是IDEA本身就有下载jar文件的功能，
+只要在工程设置-库-添加，输入maven的库名称（通常是包名-冒号-库名-冒号-版本），
+然后勾选输出到目录，即可下载所有相关的jar文件。
+不过native库有点特殊，需要另外在浏览器里面下，用IDEA可能会提示说下失败，
+可能是因为native库是区分平台的，导致IDEA无法处理这样的maven配置
+```
 * https://github.com/Max-Grabov/FVPReimplement
 * ============================================
 * https://github.com/ArisuMika520/FVP-Yuki
