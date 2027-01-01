@@ -7015,6 +7015,10 @@ http://www.flash8.net/
 * https://github.com/CosmicRunner123/Nyanroid/blob/main/docs/catsystem2.md
 * https://github.com/Sirush/Jiten/blob/master/Jiten.Cli/Extractors/Cs2Extractor.cs
 * https://github.com/weimingtom/FelineSystem2_fork
+```
+我测试过FelineSystem2支持steam版英文版的灰果的image.int文件，
+也有可能原作者就是用steam版（不过也有可能不是）
+```
 * https://github.com/jszhtian/CS2Editor  
 
 ## CNGALTools  
