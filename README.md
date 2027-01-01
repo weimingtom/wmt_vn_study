@@ -7360,6 +7360,10 @@ A键发射，L键和R键挡板，Start启动
 * (???) https://github.com/HIHINGI/rfvp
 * https://vndb.org/r?f=foFVP
 * 五彩斑斓的世界体验版, Iroseka_trial.zip, いろとりどりのセカイ 体験版, http://www.favo-soft.jp/soft/product/world/download.htm, http://www.favo-soft.jp/soft/download/trial/Iroseka_trial.zip
+```
+我测试过rfvp和jfvp好像都不是很支持steam版的英文版《五彩斑斓的世界HD》，应该是图片加载失败，
+也有可能是脚本错误，但可以看到英文字幕
+```
 * 星空のメモリア
 * https://github.com/PaperBoat258/jfvp
 ```
